@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow - Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>☀️ WeatherNow</h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <!-- Search Section -->
+        <section class="search-section">
+            <form id="search-form">
+                <label for="city-input">Search City</label>
+
+                <div class="search-box">
+                    <input
+                        type="text"
+                        id="city-input"
+                        placeholder="Enter city name..."
+                    >
+                    <button type="submit">Search</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Current Weather -->
+        <section class="current-weather">
+
+            <div class="weather-info">
+                <h2 id="city-name">Pune, India</h2>
+                <p class="date">Today's Weather</p>
+
+                <div class="temperature">
+                    <span>☀️</span>
+                    <h1>28°C</h1>
+                </div>
+
+                <h3>Sunny</h3>
+            </div>
+
+            <div class="weather-details">
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3>12 km/h</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3>65%</h3>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Forecast Section -->
+        <section class="forecast-section">
+
+            <h2>7-Day Weather Forecast</h2>
+
+            <div class="forecast-container">
+
+                <div class="forecast-card">
+                    <h3>Mon</h3>
+                    <span>☀️</span>
+                    <p>30°C</p>
+                    <small>22°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Tue</h3>
+                    <span>🌤️</span>
+                    <p>29°C</p>
+                    <small>21°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Wed</h3>
+                    <span>☁️</span>
+                    <p>27°C</p>
+                    <small>20°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Thu</h3>
+                    <span>🌧️</span>
+                    <p>25°C</p>
+                    <small>19°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Fri</h3>
+                    <span>⛅</span>
+                    <p>28°C</p>
+                    <small>21°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sat</h3>
+                    <span>☀️</span>
+                    <p>31°C</p>
+                    <small>23°C</small>
+                </div>
+
+                <div class="forecast-card">
+                    <h3>Sun</h3>
+                    <span>🌤️</span>
+                    <p>29°C</p>
+                    <small>22°C</small>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 WeatherNow | Designed with HTML & CSS</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
